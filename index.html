@@ -414,5 +414,9 @@ for(const form of document.forms){
 }
 </script>
 
-
+<script>
+  document.querySelectorAll('.skills li .num').forEach((item, index) => {
+    item.textContent = String(index + 1).padStart(2, '0');
+  });
+</script>
 </body></html>
